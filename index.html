@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Management System</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="layout">
+
+        <aside class="sidebar">
+            <div class="logo">
+                <div class="logo-icon">S</div>
+                <div>
+                    <h2>StudentMS</h2>
+                    <span>Management System</span>
+                </div>
+            </div>
+
+            <nav>
+                <a href="index.html" class="nav-link active">
+                    <span>🏠</span> Dashboard
+                </a>
+
+                <a href="students.html" class="nav-link">
+                    <span>👨‍🎓</span> Students
+                </a>
+
+                <a href="add-student.html" class="nav-link">
+                    <span>➕</span> Add Student
+                </a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <div class="admin-card">
+                    <div class="avatar">A</div>
+                    <div>
+                        <strong>Admin</strong>
+                        <small>Administrator</small>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <main class="main-content">
+
+            <header class="topbar">
+                <div>
+                    <h1>Dashboard</h1>
+                    <p>Welcome back! Here's your student overview.</p>
+                </div>
+
+                <a href="add-student.html" class="btn btn-primary">
+                    + Add Student
+                </a>
+            </header>
+
+            <section class="stats-grid">
+
+                <div class="stat-card">
+                    <div class="stat-icon blue">👨‍🎓</div>
+                    <div>
+                        <p>Total Students</p>
+                        <h2 id="totalStudents">0</h2>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon green">✓</div>
+                    <div>
+                        <p>Active Students</p>
+                        <h2 id="activeStudents">0</h2>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon orange">📚</div>
+                    <div>
+                        <p>Majors</p>
+                        <h2 id="totalMajors">0</h2>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon purple">🎓</div>
+                    <div>
+                        <p>Average Age</p>
+                        <h2 id="averageAge">0</h2>
+                    </div>
+                </div>
+
+            </section>
+
+            <section class="content-card">
+
+                <div class="card-header">
+                    <div>
+                        <h2>Recent Students</h2>
+                        <p>Recently registered students</p>
+                    </div>
+
+                    <a href="students.html" class="view-link">
+                        View All →
+                    </a>
+                </div>
+
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Student</th>
+                                <th>Major</th>
+                                <th>Age</th>
+                                <th>Email</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="recentStudents">
+                        </tbody>
+                    </table>
+                </div>
+
+            </section>
+
+        </main>
+    </div>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
